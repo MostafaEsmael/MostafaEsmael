@@ -1,11 +1,15 @@
 <!-- ===================== HEADER ===================== -->
 <h3 align="center">
 Mostafa Esmael</h3>
-
 <h4 align="center">
   <a href="https://github.com/MostafaEsmael">
 DESHA PROCESSOR  </a>
 </h4>
+
+<strong align="center">.. - .- -.-- </strong>
+<strong align="center">// CODE THE CITY</strong>
+<strong align="center">When you know the secret of the pyramids, you’ll know the secret of my tools.
+</strong>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MostafaEsmael&label=Profile%20Views&color=000000&style=for-the-badge" alt="views" />
