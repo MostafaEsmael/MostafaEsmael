@@ -94,7 +94,7 @@ const desha = {
   -->
 </p>
 
-<p align="center"><i>"Code it simple, style it bold." 🖤🤍</i></p>
+<p align="center">// CODE THE CITY</p>
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
