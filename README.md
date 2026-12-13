@@ -1,13 +1,11 @@
 <!-- ===================== HEADER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:434343&height=200&section=header&text=Mostafa%20Ismail&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Desha%20Processor%20%E2%9A%A1&descAlignY=58&descSize=20&animation=fadeIn" alt="header" />
-</p>
+<h3 align="center">
+Mostafa Esmael</h3>
 
-<p align="center">
+<h4 align="center">
   <a href="https://github.com/MostafaEsmael">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FFFFFF&background=00000000&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer+%F0%9F%92%BB;Laravel+%7C+PHP+%7C+JavaScript+%F0%9F%9A%80;Co-Founder+of+DESHLO+%F0%9F%96%A4;Always+learning+something+new+%F0%9F%8C%B1" alt="typing" />
-  </a>
-</p>
+DESHA PROCESSOR  </a>
+</h4>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MostafaEsmael&label=Profile%20Views&color=000000&style=for-the-badge" alt="views" />
@@ -20,12 +18,12 @@
 
 ```js
 const desha = {
-  name:      "Mostafa Ismail",
+  name:      "Mostafa Esmael",
   aka:       "Desha Processor",
   role:      "Full-Stack Web Developer",
   stack:     ["HTML", "CSS", "JavaScript", "PHP", "Laravel", "Bootstrap"],
-  business:  "Co-Founder @ DESHLO & DESHLO FOR HER 🖤",
-  loves:     ["Glassmorphism", "Black & White UI", "CSS Animations"],
+  business:  "Co-Founder @ DESHLO",
+  loves:     ["", "", ""],
   learning:  "New languages, new tech — and better English every day 🌱",
   motto:     "Keep it simple, clean, and maintainable.",
 };
